@@ -5,7 +5,7 @@ permalink: /
 subtitle: >
   <p>Postdoctoral Research Scientist</p>
   <p><a href='https://www.ox.ac.uk/'>University of Oxford</a> 📍Oxford, United Kingdom</p> 
-  <p><strong>E-mail</strong>: gxu86@uwo.ca / gezheng.xu@gmail.com</p> 
+  <p><strong>E-mail</strong>: gezheng.xu@dpag.ox.ac.uk / gezheng.xu@gmail.com</p> 
   <p><a href='https://scholar.google.com/citations?user=VE8oAGsAAAAJ'>Google Scholar</a> | <a href='https://github.com/xugezheng'>Github</a> | <a href="assets/pdf/cv.pdf">CV</a></p> 
 
 profile:
