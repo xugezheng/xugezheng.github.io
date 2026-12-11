@@ -3,8 +3,8 @@ layout: about
 title: Home
 permalink: /
 subtitle: >
-  <p>Postdoctoral Research Fellow in Computer Science</p>
-  <p><a href='https://www.csd.uwo.ca/'>University of Western Ontario</a>📍London, Ontario, Canada</p> 
+  <p>Postdoctoral Research Scientist</p>
+  <p><a href='https://www.ox.ac.uk/'>University of Oxford</a> 📍Oxford, United Kingdom</p> 
   <p><strong>E-mail</strong>: gxu86@uwo.ca / gezheng.xu@gmail.com</p> 
   <p><a href='https://scholar.google.com/citations?user=VE8oAGsAAAAJ'>Google Scholar</a> | <a href='https://github.com/xugezheng'>Github</a> | <a href="assets/pdf/cv.pdf">CV</a></p> 
 
@@ -13,9 +13,10 @@ profile:
   image: pic2.png
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Middlesex College 222</p>
-    <p>1151 Richmond St.</p>
-    <p>London, ON, N6H2M5, Canada</p>
+    <p>Stevens Group</p>
+    <p>Dorothy Crowfoot Hodgkin Building</p>
+    <p>South Parks Road</p>
+    <p>Oxford, OX1 3QU, United Kingdom</p>
 
 news: true # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
@@ -28,7 +29,7 @@ Put your address / P.O. box / other info right below your picture. You can also 
 
 Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them. -->
 
-Hello! I’m Gezheng, currently a Postdoctoral Research Fellow in the Machine Learning group at the University of Western Ontario. I will soon join the **Stevens Group at the University of Oxford** as a postdoctoral researcher, focusing on **AI for Bionanoscience**. I was fortunate to be co-supervised by Prof. [Boyu Wang](https://sites.google.com/site/borriewang/) and Prof. [Charles Ling](https://www.csd.uwo.ca/~xling/) (Fellow, Canadian Academy of Engineering) during my Ph.D. journey from 2021.09 to 2026.02.
+Hello! I’m Gezheng, currently a Postdoctoral Research Scientist in the [**Stevens Group**](https://www.stevensgroup.org/) at the **University of Oxford**, working on **AI for Bionanoscience** under the supervision of [Prof. Dame Molly Stevens](https://eng.ox.ac.uk/people/molly-stevens). I was fortunate to be co-supervised by Prof. [Boyu Wang](https://sites.google.com/site/borriewang/) and Prof. [Charles Ling](https://www.csd.uwo.ca/~xling/) (Fellow, Canadian Academy of Engineering) during my Ph.D. journey from 2021.09 to 2026.02.
 
 My research builds from focused technical questions around **Transfer Learning**, **Representation Learning**, **Algorithmic Fairness**, and **Uncertainty Estimation**, with recent work in **time-series foundation models** and **data protection**. Scaling outward, I am interested in how these foundations apply to broader challenges: **distribution shift and uncertainty in multimodal learning**, **knowledge transfer in LLMs and agentic systems**, and **AI for Science**. At the largest scale, I care deeply about **AI safety and privacy**, and about how advances in AI can translate into **practical impact** across science, industry, and everyday life.
 
